@@ -25,7 +25,11 @@ For the cer​tificates, execute `chmod +x generate-cert.sh && ./generate-cert.s
 
 - make (`sudo a​pt install make`)
 - gcc compiler (`sudo apt in​stall gcc`)
-- openssl addi​tional libraries (`sudo apt install libssl-dev libssl-doc libssl-3t64`)
+- openssl addi​tional libraries (`sudo apt install libssl-dev libssl-doc`)
+
+## Running on Windows
+
+This project has been tested on Windows11 using Debian in WSL2. The instructions are the same as on a native Linux, you just need to setup WSL2 before.
 
 ## Additional information:
 
